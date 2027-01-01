@@ -26,7 +26,7 @@ jobs:
       - run: |
           git diff --quiet "$(git merge-base HEAD origin/main)" HEAD -- supabase/functions/doji-eugenia/prompt.ts supabase/functions/doji-eugenia/strategy.ts test/fixtures/eval-cases.json scripts/eval.mjs ||
             echo "::warning title=The eval is owed::her prompts or the eval changed on this branch; run Actions, eval, on it before merging"
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           # The floor lives in package.json's engines.node alone; a version
           # written here would be a second copy nothing compares.
